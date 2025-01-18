@@ -1,1 +1,16 @@
-Welcome to the yafraorg wiki!
+Welcome to the yafra.org wiki!
+
+Yet Another FRAmework - not really a framework but more well selected frameworks to be used for specific cases.
+
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px"><br></p>
+
+Framework | Link | Language | Usage | Overview
+-- | -- | -- | -- | --
+FastAPI | https://fastapi.tiangolo.com | Python | Backend API | RESTful API, GraphQL, ORM SQLAlchemy, ..
+.NET Core | https://dotnet.microsoft.com | C# | Backend API | RESTful API, ORM
+PySide | https://doc.qt.io/qtforpython-6/index.html | Python | Fat Clients | MacOS, Linux, Windows based on Qt
+ElectronJS | https://www.electronjs.org | JS / Typescript | Fat Clients | MacOS, Linux, Winodws based on HTML/CSS/JS
+Astro | https://astro.build | Javascript | Static Webseite | Lots of templates and adding, can mix markdown
+Angular | https://angular.dev | Typescript | SPA | Enterprise UI Framework
+Rich | https://github.com/Textualize/rich | Python | CLI | ASCII UI
+
