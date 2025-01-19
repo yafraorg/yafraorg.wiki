@@ -4,8 +4,8 @@ Yet Another FRAmework - not really a framework but more well selected frameworks
 
 <p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px"><br></p>
 
-Framework | Link | Language | Usage
--- | -- | -- | --
+Framework | Link | Language | Usage | Overview
+-- | -- | -- | -- | --
 FastAPI | https://fastapi.tiangolo.com | Python | Backend API | RESTful API, GraphQL, ORM SQLAlchemy, ..
 .NET Core | https://dotnet.microsoft.com | C# | Backend API | RESTful API, ORM
 PySide | https://doc.qt.io/qtforpython-6/index.html | Python | Fat Clients | MacOS, Linux, Windows based on Qt
@@ -16,8 +16,8 @@ Rich | https://github.com/Textualize/rich | Python | CLI | ASCII UI
 
 Recommended databases:
 
-Database | Link | Language | Usage | Overview
--- | -- | -- | -- | --
+Database | Link | Language | Usage
+-- | -- | -- | --
 MariaDB | https://mariadb.org | all | Transactional data and queries, SQL
 SQLlite | https://www.sqlite.org | all | Small and in-memory database, SQL
 MongoDB | https://www.mongodb.com | all | Document oriented, transactions, NO-SQL
