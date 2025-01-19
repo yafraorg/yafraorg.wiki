@@ -14,3 +14,11 @@ Astro | https://astro.build | Javascript | Static Webseite | Lots of templates a
 Angular | https://angular.dev | Typescript | SPA | Enterprise UI Framework
 Rich | https://github.com/Textualize/rich | Python | CLI | ASCII UI
 
+Recommended databases:
+
+Database | Link | Language | Usage | Overview
+-- | -- | -- | -- | --
+MariaDB | https://mariadb.org | all | Transactional data and queries, SQL
+SQLlite | https://www.sqlite.org | all | Small and in-memory database, SQL
+MongoDB | https://www.mongodb.com | all | Document oriented, transactions, NO-SQL
+Redis | https://redis.io | all | In-Memory, speed in mind, NO-SQL
