@@ -4,8 +4,8 @@ Yet Another FRAmework - not really a framework but more well selected frameworks
 
 <p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px"><br></p>
 
-Framework | Link | Language | Usage | Overview
--- | -- | -- | -- | --
+Framework | Link | Language | Usage
+-- | -- | -- | --
 FastAPI | https://fastapi.tiangolo.com | Python | Backend API | RESTful API, GraphQL, ORM SQLAlchemy, ..
 .NET Core | https://dotnet.microsoft.com | C# | Backend API | RESTful API, ORM
 PySide | https://doc.qt.io/qtforpython-6/index.html | Python | Fat Clients | MacOS, Linux, Windows based on Qt
