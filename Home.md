@@ -24,3 +24,10 @@ MariaDB | https://mariadb.org | all | Transactional data and queries, SQL
 SQLlite | https://www.sqlite.org | all | Small and in-memory database, SQL
 MongoDB | https://www.mongodb.com | all | Document oriented, transactions, NO-SQL
 Redis | https://redis.io | all | In-Memory, speed in mind, NO-SQL
+
+
+Recommended cloud services:
+
+Cloud Service | Link | Language | Usage
+-- | -- | -- | --
+Azure IoT | https://azure.microsoft.com/en-us/products/iot-hub | all | IoT with MQTT
