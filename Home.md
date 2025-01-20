@@ -1,6 +1,6 @@
 Welcome to the yafra.org wiki!
 
-Yet Another FRAmework - not really a framework but more well selected frameworks to be used for specific cases.
+Yet Another FRAmework - not really a framework but more well selected frameworks to be used for specific cases. Some of the software needs commercial use licenses, but are free for non commercial use.
 
 <p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px"><br></p>
 
