@@ -16,6 +16,7 @@ Rich | https://github.com/Textualize/rich | Python | CLI | ASCII UI
 Arduino | https://github.com/arduino/arduino-cli | C/C++ | Board | Programming Arduino Boards / M5
 NRF | https://github.com/NordicSemiconductor | C | Board | Nordic Semiconductor Boards
 
+
 Recommended databases:
 
 Database | Link | Language | Usage
@@ -25,6 +26,15 @@ SQLlite | https://www.sqlite.org | all | Small and in-memory database, SQL
 MongoDB | https://www.mongodb.com | all | Document oriented, transactions, NO-SQL
 Redis | https://redis.io | all | In-Memory, speed in mind, NO-SQL
 
+
+
+
+Recommended AI frameworks:
+
+AI framework | Link | Language | Usage
+-- | -- | -- | --
+LM Studio | https://lmstudio.ai | all | Run https://huggingface.co models locally, emulates an OpenAI API
+Ollma | https://ollama.com | Python | Run LLAMA and other models locally
 
 Recommended cloud services:
 
