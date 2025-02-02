@@ -43,3 +43,11 @@ Cloud Service | Link | Language | Usage
 -- | -- | -- | --
 Azure IoT | https://azure.microsoft.com/en-us/products/iot-hub | all | IoT with MQTT - cloud based
 Apache ActiveMQ | https://activemq.apache.org | all | MQTT, AMQP, STOMP - on premises hosting
+
+Recommended docker / container base images:
+
+Image | Link | Usage
+-- | -- | --
+Slim Debian | https://hub.docker.com/_/debian | slim debian linux, based on standard libc
+Alpine Linux | https://hub.docker.com/_/alpine | linux based on musl libc, very small and secure
+
