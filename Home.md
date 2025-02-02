@@ -12,7 +12,7 @@ PySide | https://doc.qt.io/qtforpython-6/index.html | Python | Fat Clients | Mac
 ElectronJS | https://www.electronjs.org | JS / Typescript | Fat Clients | MacOS, Linux, Winodws based on HTML/CSS/JS
 Astro | https://astro.build | Javascript | Static Webseite | Lots of templates and adding, can mix markdown
 Angular | https://angular.dev | Typescript | SPA | Enterprise UI Framework
-Alpie.js | https://alpinejs.dev | Typescript | SPA | Simple UI
+Alpine.js | https://alpinejs.dev | Typescript | SPA | Simple UI
 Rich | https://github.com/Textualize/rich | Python | CLI | ASCII UI
 Arduino | https://github.com/arduino/arduino-cli | C/C++ | Board | Programming Arduino Boards / M5
 NRF | https://github.com/NordicSemiconductor | C | Board | Nordic Semiconductor Boards
