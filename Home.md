@@ -12,6 +12,7 @@ PySide | https://doc.qt.io/qtforpython-6/index.html | Python | Fat Clients | Mac
 ElectronJS | https://www.electronjs.org | JS / Typescript | Fat Clients | MacOS, Linux, Winodws based on HTML/CSS/JS
 Astro | https://astro.build | Javascript | Static Webseite | Lots of templates and adding, can mix markdown
 Angular | https://angular.dev | Typescript | SPA | Enterprise UI Framework
+Alpie.js | https://alpinejs.dev | Typescript | SPA | Simple UI
 Rich | https://github.com/Textualize/rich | Python | CLI | ASCII UI
 Arduino | https://github.com/arduino/arduino-cli | C/C++ | Board | Programming Arduino Boards / M5
 NRF | https://github.com/NordicSemiconductor | C | Board | Nordic Semiconductor Boards
@@ -40,4 +41,5 @@ Recommended cloud services:
 
 Cloud Service | Link | Language | Usage
 -- | -- | -- | --
-Azure IoT | https://azure.microsoft.com/en-us/products/iot-hub | all | IoT with MQTT
+Azure IoT | https://azure.microsoft.com/en-us/products/iot-hub | all | IoT with MQTT - cloud based
+Apache ActiveMQ | https://activemq.apache.org | all | MQTT, AMQP, STOMP - on premises hosting
