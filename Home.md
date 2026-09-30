@@ -9,7 +9,7 @@ Framework | Link | Language | Usage | Overview
 FastAPI | https://fastapi.tiangolo.com | Python | Backend API | RESTful API, GraphQL, ORM SQLAlchemy, ..
 .NET Core | https://dotnet.microsoft.com | C# | Backend API | RESTful API, ORM
 PySide | https://doc.qt.io/qtforpython-6/index.html | Python | Fat Clients | MacOS, Linux, Windows based on Qt
-ElectronJS | https://www.electronjs.org | JS / Typescript | Fat Clients | MacOS, Linux, Winodws based on HTML/CSS/JS
+Avalonia UI | https://avaloniaui.net | C# | Fat Clients | MacOS, Linux, Winodws and mobile devices
 Astro | https://astro.build | Javascript | Static Webseite | Lots of templates and adding, can mix markdown
 Angular | https://angular.dev | Typescript | SPA | Enterprise UI Framework
 Alpine.js | https://alpinejs.dev | Typescript | SPA | Simple UI
